@@ -23,7 +23,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 | Platform | Status | Keterangan |
 |---|---|---|
-| Android (APK) | Dalam pengembangan | Migrasi basis kode Quriva, rebrand, build pertama via GitHub Actions |
+| Android (APK) | Rilis pengujian v0.1.0 tersedia | [Unduh APK](https://github.com/barz-dev/huvana-android/releases/latest) — build CI, debug-signing |
 | iOS | Belum tersedia | Membutuhkan macOS + Xcode + akun signing Apple |
 | Desktop | Belum tersedia | Direncanakan setelah Android stabil |
 | Website barz.web.id/huvana | Disiapkan terpisah | Landing page pengenalan dan tautan unduh saja |
@@ -41,14 +41,19 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 ## Unduh
 
-Rilis pertama akan tersedia di [GitHub Releases](https://github.com/barz-dev/Huvana/releases) setelah build CI lulus dan APK diuji dapat dipasang. Nomor versi, ukuran berkas, tanggal rilis, dan checksum SHA-256 akan dicantumkan pada setiap rilis.
+**v0.1.0** — rilis pengujian awal (13 Desember 2026):
+
+- [Unduh APK](https://github.com/barz-dev/huvana-android/releases/download/v0.1.0/Huvana-v0.1.0-android.apk) (5.4 MB) · [AAB](https://github.com/barz-dev/huvana-android/releases/download/v0.1.0/Huvana-v0.1.0-android.aab) (9.6 MB) · [Checksum SHA-256](https://github.com/barz-dev/huvana-android/releases/download/v0.1.0/SHA256SUMS.txt)
+- Android 7.0 (API 24) ke atas. APK ditandatangani debug-key untuk side-load; izinkan instalasi dari sumber tidak dikenal bila Android meminta.
+- SHA-256 APK: `a5a286b6100c45b1b29c6cfaf7fc8c3da4b09f9a507e0cd9d5f71933062f36cb`
+- Rilis berikutnya dengan changelog tersedia di [Releases huvana-android](https://github.com/barz-dev/huvana-android/releases).
 
 ## Struktur Repositori
 
 | Repositori | Isi |
 |---|---|
 | [barz-dev/Huvana](https://github.com/barz-dev/Huvana) | Repo utama: informasi produk, dokumentasi rilis, aset brand |
-| barz-dev/huvana-android | Source code Android lengkap (dibuat saat source siap) |
+| [barz-dev/huvana-android](https://github.com/barz-dev/huvana-android) | Source code Android lengkap (Kotlin + Compose) dengan CI build dan release otomatis |
 | barz-dev/huvana-ios | Source iOS (jika benar-benar dikembangkan) |
 | barz-dev/huvana-desktop | Source desktop (jika benar-benar dikembangkan) |
 

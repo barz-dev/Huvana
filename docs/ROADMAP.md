@@ -24,11 +24,11 @@ Audit dilakukan 13 Desember 2026 terhadap `LT-SYAII/quriva` (branch `main`, comm
 |---|---|---|
 | 1. Audit | Akses repo sumber, audit struktur, fitur, dependensi, lisensi | SELESAI (13 Des 2026) |
 | 2. Repo utama | Buat isi repo `barz-dev/Huvana`: README, logo, roadmap, lisensi | SELESAI (13 Des 2026) |
-| 3. Transformasi source | Migrasi source ke `huvana-android`: rename package `com.huvana.app`, rebrand string/resource/tema/splash/icon, ganti arah self-update ke rilis Huvana, onboarding first-launch, penataan ulang navigasi dan palet Huvana | TERJADWAL |
+| 3. Transformasi source | Migrasi source ke `huvana-android`: rename package `com.huvana.app`, rebrand string/resource/tema/splash/icon, ganti arah self-update ke rilis Huvana, onboarding first-launch, penataan ulang navigasi dan palet Huvana | SELESAI (13 Des 2026) |
 | 4. Audio lanjutan | Pemutaran surah penuh sebagai satu track untuk sumber yang menyediakan, peningkatan Timer Ngaji (berhenti setelah surah) | TERJADWAL |
-| 5. CI/CD | Workflow GitHub Actions: build debug APK otomatis per commit, build release APK + AAB per tag, unggah ke GitHub Release dengan checksum SHA-256 | TERJADWAL |
-| 6. QA | Uji pasang APK, playback, background, Timer Ngaji, mode baca sambil dengar | TERJADWAL |
-| 7. Rilis | Tag v0.1.0 (atau v1.0.0 jika lolos QA), GitHub Release + changelog | TERJADWAL |
+| 5. CI/CD | Workflow GitHub Actions: build debug APK otomatis per commit, build release APK + AAB per tag, unggah ke GitHub Release dengan checksum SHA-256 | SELESAI (13 Des 2026) |
+| 6. QA | Uji pasang APK, playback, background, Timer Ngaji, mode baca sambil dengar | BERJALAN — CI build debug & release lulus; uji pasang di perangkat nyata oleh developer |
+| 7. Rilis | Tag v0.1.0 (atau v1.0.0 jika lolos QA), GitHub Release + changelog | SELESAI untuk v0.1.0 — rilis pengujian berisi APK 5.4 MB + AAB 9.6 MB + checksum |
 | 8. Website | Berkas landing page statis untuk barz.web.id/huvana (deploy oleh developer) | TERJADWAL |
 | iOS | IPA | NOT AVAILABLE — lingkungan build tanpa macOS/Xcode/signing Apple |
 | Desktop | Installer Windows/macOS/Linux | NOT AVAILABLE — dievaluasi setelah Android stabil |
