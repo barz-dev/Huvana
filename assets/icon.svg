@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Huvana icon">
+  <rect width="512" height="512" rx="112" fill="#0E0C09"/>
+  <!-- Mark: mihrab arch + crescent (original geometry) -->
+  <g>
+    <path d="M148 372 L148 224 C148 156 180 120 256 92 C332 120 364 156 364 224 L364 372 Z"
+          fill="none" stroke="#E3A455" stroke-width="20" stroke-linejoin="round"/>
+    <path d="M186 372 L186 240 C186 196 204 170 256 148 C308 170 326 196 326 240 L326 372 Z"
+          fill="none" stroke="#5C4A32" stroke-width="12" stroke-linejoin="round"/>
+    <circle cx="256" cy="66" r="26" fill="#F2E9DC"/>
+    <circle cx="270" cy="56" r="23" fill="#0E0C09"/>
+  </g>
+</svg>

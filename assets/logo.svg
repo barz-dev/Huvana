@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220" role="img" aria-label="Huvana">
+  <rect width="720" height="220" rx="28" fill="#0E0C09"/>
+  <!-- Mark: mihrab arch + crescent (original geometry) -->
+  <g>
+    <path d="M46 158 L46 96 C46 58 62 40 88 28 C114 40 130 58 130 96 L130 158 Z"
+          fill="none" stroke="#E3A455" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M62 158 L62 102 C62 74 72 60 88 50 C104 60 114 74 114 102 L114 158 Z"
+          fill="none" stroke="#5C4A32" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="88" cy="20" r="9" fill="#F2E9DC"/>
+    <circle cx="93" cy="16" r="8" fill="#0E0C09"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="180" y="122" font-family="Georgia, 'Times New Roman', serif" font-weight="bold"
+        font-size="58" letter-spacing="16" fill="#F2E9DC">HUVANA</text>
+  <text x="185" y="158" font-family="Helvetica, Arial, sans-serif"
+        font-size="14" letter-spacing="5" fill="#8A8578">QURAN · MUROTTAL · TIMER NGAJI</text>
+</svg>
