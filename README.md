@@ -23,7 +23,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 | Platform | Status | Keterangan |
 |---|---|---|
-| Android (APK) | **v0.5.1 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
+| Android (APK) | **v0.6.0 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
 | iOS | Source code tersedia | [huvana-ios](https://github.com/barz-dev/huvana-ios) — SwiftUI + XcodeGen, build manual di macOS. IPA belum tersedia |
 | Desktop | Source code tersedia | [huvana-desktop](https://github.com/barz-dev/huvana-desktop) — Compose Desktop (Kotlin), build manual `./gradlew run` |
 | Website barz.web.id/huvana | Disiapkan terpisah | Landing page pengenalan dan tautan unduh saja |
@@ -33,8 +33,8 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 - Baca Al-Qur'an lengkap 114 surah dan 30 juz, teks Arab Utsmani dengan terjemahan Indonesia, dapat dibaca offline
 - Tajwid berwarna, kata per kata, transliterasi, tafsir, dan bookmark ayat
 - Murottal dengan pilihan qari, pemutaran latar belakang, kontrol layar kunci, unduh per surah
-- **Mode Lirik** — ayat yang sedang diputar tampil besar dan terang, lainnya diredupkan, gulir otomatis, ketuk untuk lompat (ala lirik Spotify)
-- **Video Lirik Murottal** — pilih surah (pendek sampai Al-Baqarah penuh) dan qari, proses berjalan di layanan latar belakang dengan notifikasi progres, hasil bisa diputar, diunduh ke galeri, dibagikan, dan tersimpan di riwayat. Video kini sinematik: intro berornamen, latar animasi berlapis (tampilan aplikasi, pola geometri, partikel emas), efek Ken Burns tiap ayat, dan segel brand di outro. Video tuntas sampai ayat terakhir — durasi dihitung dari audio yang benar-benar didekode, bukan metadata MP3. Setiap video membawa tanda "Huvana" di sudut kanan atas dan "barz-developer" transparan kecil di sudut kiri atas
+- **Mode Lirik** — ayat yang sedang diputar tampil besar dan terang, lainnya diredupkan, gulir otomatis, ketuk untuk lompat (ala lirik Spotify) + aksi cepat: salin ayat aktif & buat Video Lirik langsung dari pemutar
+- **Video Lirik Murottal** — pilih surah (pendek sampai Al-Baqarah penuh) dan qari, proses berjalan di layanan latar belakang dengan notifikasi progres, hasil bisa diputar, diunduh ke galeri, dibagikan, dan tersimpan di riwayat. Video kini tampil seperti **rekaman layar Mode Lirik**: daftar ayat bergulir otomatis ayat-per-ayat mengikuti audio (ayat aktif besar & terang, lainnya redup, terjemahan di bawahnya), visualizer mengikuti intensitas bacaan nyata (RMS dari audio), slider progres + waktu + kontrol pemutar di bawah. Video tuntas sampai ayat terakhir — durasi dihitung dari audio yang benar-benar didekode, bukan metadata MP3. Setiap video membawa tanda "Huvana" di sudut kanan atas dan "barz-developer" transparan kecil di sudut kiri atas
 - **Island Huvana** — pil mengambang ala dynamic island saat murottal diputar di luar aplikasi; ketuk untuk membaca ayatnya
 - **7 gaya visual** — Huvana Night, Ivory Dawn, Neo Brutalism, Liquid Glass, Masjid Malam, Sakura, Mushaf Paper (masing-masing punya varian terang & gelap)
 - **Pengingat kangen** — notifikasi lucu saat aplikasi lama tidak dibuka (12 jam, 1 hari, 2 hari, dst; pesan berganti tiap hari)
@@ -46,19 +46,22 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 ## Unduh
 
-**v0.5.1 — Video Lirik Tuntas, Tidak Berhenti di Tengah** (16 Desember 2026):
+**v0.6.0 — Video Lirik ala Rekaman Layar Mode Lirik** (16 Desember 2026):
 
-- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.5.1/Huvana-v0.5.1-android.apk) (6.4 MB) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.5.1/Huvana-v0.5.1-android.aab) (10.8 MB) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.5.1/SHA256SUMS.txt)
-- Android 7.0 (API 24) ke atas. Izinkan instalasi dari sumber tidak dikenal bila Android meminta.
-- SHA-256 APK: `bbb48b8bbaa979982f15d5d80bb92e93b45fcfad91c49a89f9f50ad36e24769c`
-- **Perbaikan utama — video lirik tidak berhenti di tengah lagi:**
-  - Durasi tiap ayat dihitung dari audio yang benar-benar didekode (PCM nyata 44,1 kHz stereo), bukan metadata MP3 yang sering salah pada berkas VBR — bacaan tidak terpotong di tengah kata dan video tuntas sampai ayat terakhir
-  - Audio diturunkan ke PCM lebih dahulu, lalu disalurkan ke encoder tanpa dekoder di tengah render — tidak ada proses macet di tengah jalan
-  - Penutup render wajib: EOS audio & video tercetak penuh sebelum video dianggap selesai; bila encoder gagal, aplikasi melaporkan gagal secara jelas (tidak lagi menyimpan MP4 pendek diam-diam)
-  - Tahap baru di notifikasi progres: "Menganalisis audio ayat N" sebelum "Membuat video"
-- **Watermark lebih kecil & elegan:**
-  - Teks "barz-developer" transparan kini kecil di sudut kiri atas, sebaris dengan "Huvana" di sudut kanan atas — tidak menutupi lirik maupun konten
-- Pasang langsung di atas v0.5.0 (kunci rilis stabil sama)
+- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.6.0/Huvana-v0.6.0-android.apk) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.6.0/Huvana-v0.6.0-android.aab) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.6.0/SHA256SUMS.txt)
+- Android 7.0 (API 24) ke atas. Pasang langsung di atas v0.5.1 (kunci rilis stabil sama).
+- **Perbaikan utama — video tidak lagi beku hanya bersuara:**
+  - Akar masalah ditemukan: stempel waktu frame video dikirim dalam microdetik padahal sistem menuntut nanodetik — seluruh ribuan frame termuat dalam ±60 ms, sehingga gambar tampak beku di satu frame padahal audio jalan utuh
+  - Sekarang setiap frame diberi stempel waktu nanodetik yang benar; gambar bergerak penuh sepanjang audio
+- **Tampilan video baru — persis fitur Mode Lirik (ala rekam layar):**
+  - Header judul surah + nama Arab + qari, seperti layar lirik aplikasi
+  - Daftar ayat bergulir otomatis ayat-per-ayat mengikuti audio dari awal sampai akhir: ayat aktif besar & terang dengan animasi pop masuk, ayat lain redup, terjemahan + label "Ayat N" di bawah ayat aktif
+  - Panel pemutar di bawah: visualizer bar yang mengikuti intensitas bacaan nyata (RMS dihitung dari audio yang di-encode, bukan animasi acak), slider progres, waktu berjalan/total, tombol prev/putar/next
+  - Mock tampilan beranda sebagai latar dihapus; latar tetap hidup (gradien drift, pola geometri islami, sinar, partikel emas, glow bernapas) tanpa mengganggu keterbacaan lirik
+- **Api Semangat 3D:** lebih besar, badan api bergradien vertikal, inti radial memancar, kilau specular, halo ganda — dan saat kartu Ritme Tilawah ditekan, api menyala-naik membesar dengan pegas (tidak flat lagi)
+- **Fitur tambahan di Mode Lirik:** tombol salin ayat aktif (teks Arab + terjemahan + lokasi, langsung ke papan klip) dan tombol buat Video Lirik langsung dari pemutar (surah & qari yang sedang diputar)
+
+**Riwayat v0.5.1** (16 Desember 2026): [video lirik tuntas sampai ayat terakhir](https://github.com/barz-dev/Huvana/releases/tag/v0.5.1) — durasi tiap ayat dari PCM nyata 44,1 kHz (bukan metadata MP3 VBR), penutup render wajib EOS dua track, watermark "barz-developer" transparan kecil di sudut kiri atas.
 
 **Riwayat v0.5.0** (16 Desember 2026): [video lirik sinematik](https://github.com/barz-dev/Huvana/releases/tag/v0.5.0) — intro/outro berornamen, latar berlapis animasi (parallax, pola geometri, partikel, Ken Burns), Bagikan Surah Lengkap (teks & foto multi-halaman).
 
