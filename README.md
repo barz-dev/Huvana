@@ -23,7 +23,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 | Platform | Status | Keterangan |
 |---|---|---|
-| Android (APK) | **v0.2.0 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, debug-signing, cek-update dalam aplikasi aktif |
+| Android (APK) | **v0.4.1 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
 | iOS | Source code tersedia | [huvana-ios](https://github.com/barz-dev/huvana-ios) — SwiftUI + XcodeGen, build manual di macOS. IPA belum tersedia |
 | Desktop | Source code tersedia | [huvana-desktop](https://github.com/barz-dev/huvana-desktop) — Compose Desktop (Kotlin), build manual `./gradlew run` |
 | Website barz.web.id/huvana | Disiapkan terpisah | Landing page pengenalan dan tautan unduh saja |
@@ -34,6 +34,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 - Tajwid berwarna, kata per kata, transliterasi, tafsir, dan bookmark ayat
 - Murottal dengan pilihan qari, pemutaran latar belakang, kontrol layar kunci, unduh per surah
 - **Mode Lirik** — ayat yang sedang diputar tampil besar dan terang, lainnya diredupkan, gulir otomatis, ketuk untuk lompat (ala lirik Spotify)
+- **Video Lirik Murottal** — pilih surah (pendek sampai Al-Baqarah penuh) dan qari, proses berjalan di layanan latar belakang dengan notifikasi progres, hasil bisa diputar, diunduh ke galeri, dibagikan, dan tersimpan di riwayat. Setiap video membawa tanda "Huvana" di sudut dan "barz-developer" transparan di tengah
 - **Island Huvana** — pil mengambang ala dynamic island saat murottal diputar di luar aplikasi; ketuk untuk membaca ayatnya
 - **7 gaya visual** — Huvana Night, Ivory Dawn, Neo Brutalism, Liquid Glass, Masjid Malam, Sakura, Mushaf Paper (masing-masing punya varian terang & gelap)
 - **Pengingat kangen** — notifikasi lucu saat aplikasi lama tidak dibuka (12 jam, 1 hari, 2 hari, dst; pesan berganti tiap hari)
@@ -41,22 +42,25 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 - Timer Ngaji, hafalan, khatam, pelacak ibadah, kalender Islam, doa & dzikir, widget beranda (jam + salat berikutnya + hijriah)
 - Share ayat dengan footer *Download aplikasi Huvana gratis — https://barz.web.id*
 - Cek pembaruan dalam aplikasi (tidak lagi 404) + onboarding 3 halaman yang tampil sekali
+- **Laporkan masalah** — kalau aplikasi keluar mendadak, detail teknisnya tercatat dan bisa disalin/dibagikan dari Pengaturan
 
 ## Unduh
 
-**v0.2.0 — Big Refresh** (13 Desember 2026):
+**v0.4.1 — Perbaikan Pembaruan & Video Lirik** (16 Desember 2026):
 
-- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.2.0/Huvana-v0.2.0-android.apk) (6.7 MB) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.2.0/Huvana-v0.2.0-android.aab) (10.9 MB) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.2.0/SHA256SUMS.txt)
-- Android 7.0 (API 24) ke atas. APK ditandatangani debug-key untuk side-load; izinkan instalasi dari sumber tidak dikenal bila Android meminta.
-- SHA-256 APK: `410e182e2e1af988e2efcbe504cf603603be24209506c69964bb946dc2df7e22`
-- Instal versi 0.1.0 lama? Bukalah Huvana → Pengaturan → Periksa pembaruan, atau unduh langsung di sini.
+- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.4.1/Huvana-v0.4.1-android.apk) (6.4 MB) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.4.1/Huvana-v0.4.1-android.aab) (10.8 MB) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.4.1/SHA256SUMS.txt)
+- Android 7.0 (API 24) ke atas. Izinkan instalasi dari sumber tidak dikenal bila Android meminta.
+- SHA-256 APK: `925b0f0b5a2bc62f25ddea7328d3a9cf652b6d9a451c06dc053b7626c83218cf`
+- **Penting sekali ini saja:** versi sebelum v0.4.1 dibangun CI dengan kunci acak, jadi memasang v0.4.1 di atasnya bisa ditolak Android ("bentrok"). Hapus dulu Huvana lama, pasang v0.4.1, dan sejak itu semua pembaruan berikutnya terpasang langsung tanpa konflik karena semua rilis kini ditandatangani kunci rilis stabil yang sama.
+
+**Riwayat v0.4.0** (15 Desember 2026): [Video Lirik Murottal](https://github.com/barz-dev/Huvana/releases/tag/v0.4.0), kode backup, notifikasi harian andal berbunyi, maskot kucing, 8 widget.
 
 ## Struktur Repositori
 
 | Repositori | Isi |
 |---|---|
 | [barz-dev/Huvana](https://github.com/barz-dev/Huvana) | Repo utama: informasi produk, dokumentasi rilis, aset brand, **APK & AAB di Releases** |
-| [barz-dev/huvana-android](https://github.com/barz-dev/huvana-android) | Source code Android (Kotlin + Compose) — source-only, CI build artifact, tanpa release |
+| [barz-dev/huvana-android](https://github.com/barz-dev/huvana-android) | Source code Android (Kotlin + Compose) — CI build; rilis otomatis ke repo utama saat tag v* |
 | [barz-dev/huvana-ios](https://github.com/barz-dev/huvana-ios) | Source code iOS (SwiftUI + XcodeGen) — source-only, build manual |
 | [barz-dev/huvana-desktop](https://github.com/barz-dev/huvana-desktop) | Source code Desktop (Compose Desktop + JLayer) — source-only, build manual |
 
