@@ -23,7 +23,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 | Platform | Status | Keterangan |
 |---|---|---|
-| Android (APK) | **v0.4.1 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
+| Android (APK) | **v0.4.2 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
 | iOS | Source code tersedia | [huvana-ios](https://github.com/barz-dev/huvana-ios) — SwiftUI + XcodeGen, build manual di macOS. IPA belum tersedia |
 | Desktop | Source code tersedia | [huvana-desktop](https://github.com/barz-dev/huvana-desktop) — Compose Desktop (Kotlin), build manual `./gradlew run` |
 | Website barz.web.id/huvana | Disiapkan terpisah | Landing page pengenalan dan tautan unduh saja |
@@ -40,20 +40,22 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 - **Pengingat kangen** — notifikasi lucu saat aplikasi lama tidak dibuka (12 jam, 1 hari, 2 hari, dst; pesan berganti tiap hari)
 - Kompas kiblat yang benar-benar jalan: fallback magnetometer, utara sejati (deklinasi), kalibrasi angka-8
 - Timer Ngaji, hafalan, khatam, pelacak ibadah, kalender Islam, doa & dzikir, widget beranda (jam + salat berikutnya + hijriah)
-- Share ayat dengan footer *Download aplikasi Huvana gratis — https://barz.web.id*
+- **Bagikan Ayat** — satu tombol per ayat dengan 3 mode: bagikan teks (Arab + terjemahan), bagikan sebagai foto (4 template kartu, ukuran mengikuti panjang ayat), dan simpan foto ke Galeri
 - Cek pembaruan dalam aplikasi (tidak lagi 404) + onboarding 3 halaman yang tampil sekali
 - **Laporkan masalah** — kalau aplikasi keluar mendadak, detail teknisnya tercatat dan bisa disalin/dibagikan dari Pengaturan
 
 ## Unduh
 
-**v0.4.1 — Perbaikan Pembaruan & Video Lirik** (16 Desember 2026):
+**v0.4.2 — Video Lirik Tidak Lagi Hitam & Bagikan Ayat** (16 Desember 2026):
 
-- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.4.1/Huvana-v0.4.1-android.apk) (6.4 MB) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.4.1/Huvana-v0.4.1-android.aab) (10.8 MB) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.4.1/SHA256SUMS.txt)
+- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.4.2/Huvana-v0.4.2-android.apk) (6.4 MB) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.4.2/Huvana-v0.4.2-android.aab) (10.8 MB) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.4.2/SHA256SUMS.txt)
 - Android 7.0 (API 24) ke atas. Izinkan instalasi dari sumber tidak dikenal bila Android meminta.
-- SHA-256 APK: `925b0f0b5a2bc62f25ddea7328d3a9cf652b6d9a451c06dc053b7626c83218cf`
-- **Penting sekali ini saja:** versi sebelum v0.4.1 dibangun CI dengan kunci acak, jadi memasang v0.4.1 di atasnya bisa ditolak Android ("bentrok"). Hapus dulu Huvana lama, pasang v0.4.1, dan sejak itu semua pembaruan berikutnya terpasang langsung tanpa konflik karena semua rilis kini ditandatangani kunci rilis stabil yang sama.
+- SHA-256 APK: `d51c6badf878b45df3fcfebf6a3a6c642192ce8f57cacc4ff25afe9064306eb9`
+- **Perbaikan inti:** video lirik sebelumnya bisa tampil hitam polos padahal suaranya jalan — mesin render kini lewat jalur OpenGL/Surface sehingga isi dan warna frame selalu tampil di semua perangkat, dan teks ayat Arab + terjemahan di dalam video dibuat lebih besar
+- **Fitur baru:** tombol Bagikan pada tiap ayat kini membuka sheet dengan 3 mode — Bagikan Teks, Bagikan sebagai Foto (4 template kartu, tinggi kartu menyesuaikan panjang ayat), dan Simpan Foto ke Galeri
+- Pasang langsung di atas v0.4.1 (kunci rilis stabil sama); dari versi sebelum v0.4.1 tetap disarankan hapus dulu aplikasi lama
 
-**Riwayat v0.4.0** (15 Desember 2026): [Video Lirik Murottal](https://github.com/barz-dev/Huvana/releases/tag/v0.4.0), kode backup, notifikasi harian andal berbunyi, maskot kucing, 8 widget.
+**Riwayat v0.4.1** (16 Desember 2026): keystore rilis stabil (pembaruan tidak bentrok), perbaikan FC video lirik, laporan masalah otomatis. **Riwayat v0.4.0** (15 Desember 2026): [Video Lirik Murottal](https://github.com/barz-dev/Huvana/releases/tag/v0.4.0), kode backup, notifikasi harian andal berbunyi, maskot kucing, 8 widget.
 
 ## Struktur Repositori
 
