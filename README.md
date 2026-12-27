@@ -23,7 +23,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 | Platform | Status | Keterangan |
 |---|---|---|
-| Android (APK) | **v0.6.0 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
+| Android (APK) | **v0.7.0 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
 | iOS | Source code tersedia | [huvana-ios](https://github.com/barz-dev/huvana-ios) — SwiftUI + XcodeGen, build manual di macOS. IPA belum tersedia |
 | Desktop | Source code tersedia | [huvana-desktop](https://github.com/barz-dev/huvana-desktop) — Compose Desktop (Kotlin), build manual `./gradlew run` |
 | Website barz.web.id/huvana | Disiapkan terpisah | Landing page pengenalan dan tautan unduh saja |
@@ -40,26 +40,29 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 - **Pengingat kangen** — notifikasi lucu saat aplikasi lama tidak dibuka (12 jam, 1 hari, 2 hari, dst; pesan berganti tiap hari)
 - Kompas kiblat yang benar-benar jalan: fallback magnetometer, utara sejati (deklinasi), kalibrasi angka-8
 - Timer Ngaji, hafalan, khatam, pelacak ibadah, kalender Islam, doa & dzikir, widget beranda (jam + salat berikutnya + hijriah)
+- **Navigasi baru v0.7.0** — dock kaca 5 tab (Beranda, Cari, Studio, Ibadah, Menu) yang mengambang di semua layar utama, status tab aktif tersinkron, state tiap tab tersimpan
+- **Ibadah Harian (v0.7.0)** — satu pusat rutinitas: salat & kiblat, tasbih, khatam, hafalan, kalender Islam, koleksi islami, hari Jumat, tajwid + checklist amalan harian
+- **Tasbih Digital (v0.7.0)** — penghitung dzikir dengan getar, 5 lafaz dzikir (Subhanallah, Alhamdulillah, Allahuakbar, Astaghfirullah, Laa ilaaha illallah), target 33/99/100/1000, cincin progres, total statistik sepanjang waktu
+- **Jelajah Fitur (v0.7.0)** — peta lengkap 378 fitur dalam 20 kategori yang bisa dicari + daftar Huvana Core Identity; semua konten keagamaan selalu menampilkan sumber yang dapat diverifikasi
+- **Verse Studio** — Video Lirik kini hadir sebagai "Verse Studio", studio pembuatan video ayat ala lirik Spotify
 - **Bagikan Ayat & Surah Lengkap** — per ayat: 3 mode (teks, foto 4 template, simpan ke Galeri, ukuran mengikuti panjang ayat); per surah: teks lengkap tanpa terpotong atau foto kartu berbrand multi-halaman
 - Cek pembaruan dalam aplikasi (tidak lagi 404) + onboarding 3 halaman yang tampil sekali
 - **Laporkan masalah** — kalau aplikasi keluar mendadak, detail teknisnya tercatat dan bisa disalin/dibagikan dari Pengaturan
 
 ## Unduh
 
-**v0.6.0 — Video Lirik ala Rekaman Layar Mode Lirik** (16 Desember 2026):
+**v0.7.0 — Pembaruan Besar UI, Navigasi & Fitur** (27 Desember 2026):
 
-- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.6.0/Huvana-v0.6.0-android.apk) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.6.0/Huvana-v0.6.0-android.aab) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.6.0/SHA256SUMS.txt)
-- Android 7.0 (API 24) ke atas. Pasang langsung di atas v0.5.1 (kunci rilis stabil sama).
-- **Perbaikan utama — video tidak lagi beku hanya bersuara:**
-  - Akar masalah ditemukan: stempel waktu frame video dikirim dalam microdetik padahal sistem menuntut nanodetik — seluruh ribuan frame termuat dalam ±60 ms, sehingga gambar tampak beku di satu frame padahal audio jalan utuh
-  - Sekarang setiap frame diberi stempel waktu nanodetik yang benar; gambar bergerak penuh sepanjang audio
-- **Tampilan video baru — persis fitur Mode Lirik (ala rekam layar):**
-  - Header judul surah + nama Arab + qari, seperti layar lirik aplikasi
-  - Daftar ayat bergulir otomatis ayat-per-ayat mengikuti audio dari awal sampai akhir: ayat aktif besar & terang dengan animasi pop masuk, ayat lain redup, terjemahan + label "Ayat N" di bawah ayat aktif
-  - Panel pemutar di bawah: visualizer bar yang mengikuti intensitas bacaan nyata (RMS dihitung dari audio yang di-encode, bukan animasi acak), slider progres, waktu berjalan/total, tombol prev/putar/next
-  - Mock tampilan beranda sebagai latar dihapus; latar tetap hidup (gradien drift, pola geometri islami, sinar, partikel emas, glow bernapas) tanpa mengganggu keterbacaan lirik
-- **Api Semangat 3D:** lebih besar, badan api bergradien vertikal, inti radial memancar, kilau specular, halo ganda — dan saat kartu Ritme Tilawah ditekan, api menyala-naik membesar dengan pegas (tidak flat lagi)
-- **Fitur tambahan di Mode Lirik:** tombol salin ayat aktif (teks Arab + terjemahan + lokasi, langsung ke papan klip) dan tombol buat Video Lirik langsung dari pemutar (surah & qari yang sedang diputar)
+- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/Huvana-v0.7.0-android.apk) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/Huvana-v0.7.0-android.aab) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/SHA256SUMS.txt)
+- Android 7.0 (API 24) ke atas. Pasang langsung di atas v0.6.0 (kunci rilis stabil sama).
+- **Navigasi baru:** dock kaca 5 tab — Beranda, Cari, Studio, Ibadah, Menu — mengambang di semua layar utama; status tab aktif tersinkron, state tiap tab tersimpan
+- **Ibadah Harian (baru):** satu pusat rutinitas — salat & kiblat, tasbih, khatam, hafalan, kalender Islam, koleksi islami, hari Jumat, tajwid — plus checklist amalan harian
+- **Tasbih Digital (baru):** penghitung dzikir dengan getar halus, 5 lafaz dzikir pilihan, target 33/99/100/1000, cincin progres, statistik total sepanjang waktu
+- **Jelajah Fitur (baru):** peta lengkap 378 fitur dalam 20 kategori yang bisa dicari + Huvana Core Identity — Huvana tidak pernah membuat ayat atau hadis; semua konten keagamaan menyertakan sumber yang dapat diverifikasi
+- **Verse Studio:** Video Lirik kini hadir sebagai studio pembuatan video ayat
+- 5 ikon Material baru (rumah, bulan sabit, kisi, tasbih, masjid) dan beranda yang lebih rapi
+
+**Riwayat v0.6.0** (16 Desember 2026): [video lirik ala rekaman layar Mode Lirik](https://github.com/barz-dev/Huvana/releases/tag/v0.6.0) — frame bergerak penuh (stempel waktu nanodetik), visualizer RMS nyata, Api Semangat 3D, aksi cepat Mode Lirik.
 
 **Riwayat v0.5.1** (16 Desember 2026): [video lirik tuntas sampai ayat terakhir](https://github.com/barz-dev/Huvana/releases/tag/v0.5.1) — durasi tiap ayat dari PCM nyata 44,1 kHz (bukan metadata MP3 VBR), penutup render wajib EOS dua track, watermark "barz-developer" transparan kecil di sudut kiri atas.
 
