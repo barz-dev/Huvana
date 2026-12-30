@@ -23,7 +23,7 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 | Platform | Status | Keterangan |
 |---|---|---|
-| Android (APK) | **v0.7.0 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
+| Android (APK) | **v1.00.00 tersedia** | [Unduh APK](https://github.com/barz-dev/Huvana/releases/latest) — build CI, kunci rilis stabil, cek-update dalam aplikasi aktif |
 | iOS | Source code tersedia | [huvana-ios](https://github.com/barz-dev/huvana-ios) — SwiftUI + XcodeGen, build manual di macOS. IPA belum tersedia |
 | Desktop | Source code tersedia | [huvana-desktop](https://github.com/barz-dev/huvana-desktop) — Compose Desktop (Kotlin), build manual `./gradlew run` |
 | Website barz.web.id/huvana | Disiapkan terpisah | Landing page pengenalan dan tautan unduh saja |
@@ -51,10 +51,20 @@ Status di bawah ini mengikuti kondisi nyata repositori, diperbarui setiap fase s
 
 ## Unduh
 
-**v0.7.0 — Pembaruan Besar UI, Navigasi & Fitur** (27 Desember 2026):
+**v1.00.00 — Alarm Adzan Ala Weker, Ramadan-Only, Offline Otomatis** (30 Desember 2026):
 
-- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/Huvana-v0.7.0-android.apk) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/Huvana-v0.7.0-android.aab) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/SHA256SUMS.txt)
-- Android 7.0 (API 24) ke atas. Pasang langsung di atas v0.6.0 (kunci rilis stabil sama).
+- [Unduh APK](https://github.com/barz-dev/Huvana/releases/download/v1.00.00/Huvana-v1.00.00-android.apk) · [AAB](https://github.com/barz-dev/Huvana/releases/download/v1.00.00/Huvana-v1.00.00-android.aab) · [Checksum SHA-256](https://github.com/barz-dev/Huvana/releases/download/v1.00.00/SHA256SUMS.txt) · [Video update](https://barz.web.id/huvana)
+- Android 7.0 (API 24) ke atas. Pasang langsung di atas versi apa pun (kunci rilis stabil sama) — cek-update dalam aplikasi otomatis menawarkan v1.00.00.
+- **Alarm adzan ala alarm weker:** adzan Masjidil Haram jernih dinormalisasi keras (-11.8 LUFS), diputar lewat stream volume ALARM, layar penuh di atas lockscreen, dan tombol "Matikan" langsung di notifikasi — tanpa buka aplikasi
+- **Alarm imsak (kring-kring) & berbuka (bel) HANYA di bulan Ramadan:** gating tanggal Hijriah dua lapis — di luar puasa tidak ada alarm nyala (bug alarm imsak di luar Ramadan diperbaiki total)
+- **Hitung mundur Ramadan** otomatis ("Ramadan tinggal X hari")
+- **Audio Al-Qur'an lengkap 114 surah terunduh otomatis** di latar belakang — senyap, tanpa notif, hemat via Wi-Fi; murottal siap offline sebelum dibuka
+- **Izin sekali-jalan:** notifikasi, alarm tepat, layar penuh, tembus Jangan Ganggu (DND), bebas penghematan baterai — satu layar rapi saat pertama dibuka
+- **Panduan Wudhu & Shalat Bergambar:** ilustrasi kartun mirip manusia, foto bisa di-zoom sampai 6x, bacaan Al-Fatihah per ayat bisa didengarkan (Al-Afasy) lengkap latin + arti
+- **Materi baru:** Rukun Islam & Iman + tauhid, Cara Masuk Islam (panduan muallaf), Akhlak & Toleransi — semua bersumber Al-Qur'an/hadits yang bisa diverifikasi
+- **Logo kembali ke maskot chibi baca Al-Qur'an** (ikon launcher baru, kontras di tema gelap & terang); teks Belajar tidak lagi tenggelam di bawah dock; suara notifikasi khusus Huvana
+
+**Riwayat v0.7.0** (27 Desember 2026): dock kaca 5 tab, Ibadah Harian, Tasbih Digital, Jelajah 378 fitur, Verse Studio — [APK](https://github.com/barz-dev/Huvana/releases/download/v0.7.0/Huvana-v0.7.0-android.apk).
 - **Navigasi baru:** dock kaca 5 tab — Beranda, Cari, Studio, Ibadah, Menu — mengambang di semua layar utama; status tab aktif tersinkron, state tiap tab tersimpan
 - **Ibadah Harian (baru):** satu pusat rutinitas — salat & kiblat, tasbih, khatam, hafalan, kalender Islam, koleksi islami, hari Jumat, tajwid — plus checklist amalan harian
 - **Tasbih Digital (baru):** penghitung dzikir dengan getar halus, 5 lafaz dzikir pilihan, target 33/99/100/1000, cincin progres, statistik total sepanjang waktu
